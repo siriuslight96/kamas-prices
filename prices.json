@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/11/2026 00:04 UTC",
+  "updated_at": "29/11/2026 07:13 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -21,56 +21,56 @@
   "data": {
     "ibendouma": {
       "Dakal": {
-        "price": 5.479,
-        "open": true
+        "price": 5.533,
+        "open": false
       },
       "Rafal": {
-        "price": 3.272,
-        "open": true
+        "price": 3.268,
+        "open": false
       },
       "Brial": {
-        "price": 3.098,
-        "open": true
+        "price": 3.093,
+        "open": false
       },
       "Kourial": {
-        "price": 5.07,
-        "open": true
+        "price": 5.104,
+        "open": false
       },
       "Orukam": {
         "price": 2.47,
-        "open": true
+        "open": false
       },
       "Tylezia": {
-        "price": 2.255,
+        "price": 2.363,
         "open": false
       },
       "Draconiros": {
         "price": 4.513,
-        "open": true
+        "open": false
       },
       "Hell Mina": {
         "price": 4.931,
-        "open": true
+        "open": false
       },
       "Imagiro": {
-        "price": 3.424,
-        "open": true
+        "price": 3.435,
+        "open": false
       },
       "Talkasha": {
-        "price": 3.479,
-        "open": true
+        "price": 3.5,
+        "open": false
       },
       "Ombre": {
         "price": 4.395,
         "open": false
       },
       "Mikhal": {
-        "price": 5.632,
-        "open": true
+        "price": 5.656,
+        "open": false
       },
       "Salar": {
-        "price": 3.04,
-        "open": true
+        "price": 3.148,
+        "open": false
       },
       "Blair": {
         "price": 17.007,
@@ -90,14 +90,14 @@
       },
       "Boune": {
         "price": 27.987,
-        "open": true
+        "open": false
       },
       "Allisteria": {
-        "price": 7.656,
-        "open": true
+        "price": 7.734,
+        "open": false
       },
       "Fallanster": {
-        "price": 2.302,
+        "price": 2.407,
         "open": false
       },
       "Pandora": {
@@ -135,7 +135,7 @@
         "open": false
       },
       "Talkasha": {
-        "price": 3.444,
+        "price": 3.488,
         "open": false
       },
       "Talok": {
@@ -143,7 +143,7 @@
         "open": false
       },
       "Boune": {
-        "price": 28.296,
+        "price": 28.286,
         "open": false
       },
       "Allisteria": {
@@ -255,67 +255,67 @@
     },
     "tryandjudge": {
       "Dakal": {
-        "price": 5.28,
-        "open": false
+        "price": 5.61,
+        "open": true
       },
       "Rafal": {
-        "price": 3.12,
+        "price": 3.05,
         "open": false
       },
       "Brial": {
-        "price": 2.93,
+        "price": 2.86,
         "open": true
       },
       "Kourial": {
-        "price": 5.32,
+        "price": 5.36,
         "open": true
       },
       "Orukam": {
-        "price": 3.26,
+        "price": 3.23,
         "open": false
       },
       "Tylezia": {
-        "price": 3.42,
+        "price": 3.29,
         "open": true
       },
       "Draconiros": {
-        "price": 5.28,
+        "price": 5.4,
         "open": true
       },
       "Hell Mina": {
-        "price": 4.24,
+        "price": 3.97,
         "open": true
       },
       "Imagiro": {
-        "price": 3.3,
+        "price": 3.16,
         "open": false
       },
       "Talkasha": {
-        "price": 3.3,
+        "price": 3.24,
         "open": true
       },
       "Ombre": {
-        "price": 4.33,
+        "price": 4.23,
         "open": false
       },
       "Mikhal": {
-        "price": 5.44,
+        "price": 5.31,
         "open": true
       },
       "Salar": {
-        "price": 3.2,
+        "price": 3.12,
         "open": true
       },
       "Boune": {
-        "price": 28.37,
-        "open": true
+        "price": 28.03,
+        "open": false
       },
       "Allisteria": {
         "price": 8.79,
         "open": true
       },
       "Fallanster": {
-        "price": 2.74,
+        "price": 2.68,
         "open": true
       }
     }
