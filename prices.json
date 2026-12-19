@@ -1,5 +1,5 @@
 {
-  "updated_at": "19/12/2026 18:47 UTC",
+  "updated_at": "19/12/2026 21:45 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -292,7 +292,13 @@
       }
     }
   },
-  "errors": {},
-  "stale_sites": [],
+  "errors": {
+    "leskamas": "page fetched but no prices matched (site layout may have changed)",
+    "tryandjudge": "page fetched but no prices matched (site layout may have changed)"
+  },
+  "stale_sites": [
+    "leskamas",
+    "tryandjudge"
+  ],
   "link_only_sites": []
 }
