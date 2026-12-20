@@ -1,5 +1,5 @@
 {
-  "updated_at": "20/12/2026 00:09 UTC",
+  "updated_at": "20/12/2026 04:56 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -114,20 +114,48 @@
       }
     },
     "leskamas": {
+      "Dakal": {
+        "price": 6.611,
+        "open": false
+      },
+      "Brial": {
+        "price": 3.52,
+        "open": false
+      },
+      "Kourial": {
+        "price": 6.534,
+        "open": false
+      },
       "Orukam": {
-        "price": 3.63,
+        "price": 3.74,
         "open": false
       },
       "Tylezia": {
-        "price": 4.356,
+        "price": 3.52,
+        "open": false
+      },
+      "Draconiros": {
+        "price": 6.567,
+        "open": false
+      },
+      "Hell Mina": {
+        "price": 3.74,
         "open": false
       },
       "Imagiro": {
-        "price": 3.63,
+        "price": 3.74,
         "open": false
       },
       "Talkasha": {
-        "price": 3.63,
+        "price": 4.323,
+        "open": false
+      },
+      "Ombre": {
+        "price": 3.52,
+        "open": false
+      },
+      "Mikhal": {
+        "price": 6.523,
         "open": false
       }
     },
@@ -293,11 +321,9 @@
     }
   },
   "errors": {
-    "leskamas": "page fetched but no prices matched (site layout may have changed)",
     "tryandjudge": "page fetched but no prices matched (site layout may have changed)"
   },
   "stale_sites": [
-    "leskamas",
     "tryandjudge"
   ],
   "link_only_sites": []
