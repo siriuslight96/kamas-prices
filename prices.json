@@ -1,5 +1,5 @@
 {
-  "updated_at": "22/12/2026 11:58 UTC",
+  "updated_at": "22/12/2026 19:02 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -21,55 +21,55 @@
   "data": {
     "ibendouma": {
       "Dakal": {
-        "price": 5.222,
+        "price": 5.831,
         "open": true
       },
       "Rafal": {
-        "price": 3.847,
+        "price": 4.016,
         "open": true
       },
       "Brial": {
-        "price": 3.631,
+        "price": 3.692,
         "open": true
       },
       "Kourial": {
-        "price": 5.699,
+        "price": 5.821,
         "open": true
       },
       "Orukam": {
-        "price": 4.013,
+        "price": 3.767,
         "open": true
       },
       "Tylezia": {
-        "price": 3.859,
-        "open": true
-      },
-      "Draconiros": {
-        "price": 5.765,
-        "open": true
-      },
-      "Hell Mina": {
-        "price": 4.752,
-        "open": true
-      },
-      "Imagiro": {
-        "price": 3.694,
-        "open": true
-      },
-      "Talkasha": {
         "price": 3.58,
         "open": true
       },
+      "Draconiros": {
+        "price": 5.331,
+        "open": true
+      },
+      "Hell Mina": {
+        "price": 5.227,
+        "open": true
+      },
+      "Imagiro": {
+        "price": 3.638,
+        "open": true
+      },
+      "Talkasha": {
+        "price": 3.694,
+        "open": true
+      },
       "Ombre": {
-        "price": 5.575,
+        "price": 4.971,
         "open": true
       },
       "Mikhal": {
-        "price": 5.701,
+        "price": 5.683,
         "open": true
       },
       "Salar": {
-        "price": 3.687,
+        "price": 3.864,
         "open": true
       },
       "Blair": {
@@ -89,57 +89,41 @@
         "open": false
       },
       "Boune": {
-        "price": 29.647,
+        "price": 29.424,
         "open": true
       },
       "Allisteria": {
-        "price": 9.069,
+        "price": 9.476,
         "open": true
       },
       "Fallanster": {
-        "price": 3.077,
+        "price": 3.07,
         "open": true
       },
       "Pandora": {
-        "price": 22.361,
+        "price": 22.313,
         "open": false
       },
       "Ogrest": {
-        "price": 35.806,
+        "price": 33.54,
         "open": false
       },
       "Rubilax": {
-        "price": 23.408,
+        "price": 23.497,
         "open": false
       }
     },
     "leskamas": {
-      "Dakal": {
-        "price": 6.567,
+      "Draconiros": {
+        "price": 6.512,
         "open": false
       },
-      "Brial": {
-        "price": 3.575,
+      "Hell Mina": {
+        "price": 5.335,
         "open": false
       },
-      "Tylezia": {
-        "price": 3.575,
-        "open": false
-      },
-      "Ombre": {
-        "price": 3.575,
-        "open": false
-      },
-      "Talok": {
-        "price": 8.91,
-        "open": false
-      },
-      "Boune": {
-        "price": 34.166,
-        "open": false
-      },
-      "Allisteria": {
-        "price": 8.91,
+      "Imagiro": {
+        "price": 4.257,
         "open": false
       }
     },
