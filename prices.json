@@ -1,5 +1,5 @@
 {
-  "updated_at": "23/12/2026 03:41 UTC",
+  "updated_at": "23/12/2026 10:58 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -21,56 +21,56 @@
   "data": {
     "ibendouma": {
       "Dakal": {
-        "price": 5.934,
-        "open": false
+        "price": 5.812,
+        "open": true
       },
       "Rafal": {
-        "price": 3.746,
-        "open": false
+        "price": 3.792,
+        "open": true
       },
       "Brial": {
-        "price": 3.397,
-        "open": false
+        "price": 3.478,
+        "open": true
       },
       "Kourial": {
-        "price": 5.589,
-        "open": false
+        "price": 5.799,
+        "open": true
       },
       "Orukam": {
-        "price": 3.679,
-        "open": false
+        "price": 3.916,
+        "open": true
       },
       "Tylezia": {
-        "price": 3.042,
-        "open": false
+        "price": 3.485,
+        "open": true
       },
       "Draconiros": {
-        "price": 5.767,
-        "open": false
+        "price": 5.587,
+        "open": true
       },
       "Hell Mina": {
-        "price": 5.47,
-        "open": false
+        "price": 5.583,
+        "open": true
       },
       "Imagiro": {
-        "price": 3.748,
-        "open": false
+        "price": 3.62,
+        "open": true
       },
       "Talkasha": {
-        "price": 3.478,
-        "open": false
+        "price": 3.659,
+        "open": true
       },
       "Ombre": {
         "price": 4.971,
-        "open": false
+        "open": true
       },
       "Mikhal": {
-        "price": 5.74,
-        "open": false
+        "price": 5.222,
+        "open": true
       },
       "Salar": {
-        "price": 3.629,
-        "open": false
+        "price": 3.709,
+        "open": true
       },
       "Blair": {
         "price": 17.007,
@@ -89,27 +89,27 @@
         "open": false
       },
       "Boune": {
-        "price": 32.247,
-        "open": false
+        "price": 31.537,
+        "open": true
       },
       "Allisteria": {
-        "price": 9.513,
-        "open": false
+        "price": 9.042,
+        "open": true
       },
       "Fallanster": {
-        "price": 3.177,
-        "open": false
+        "price": 3.216,
+        "open": true
       },
       "Pandora": {
-        "price": 22.341,
+        "price": 22.303,
         "open": false
       },
       "Ogrest": {
-        "price": 33.473,
+        "price": 33.503,
         "open": false
       },
       "Rubilax": {
-        "price": 23.419,
+        "price": 23.447,
         "open": false
       }
     },
@@ -321,9 +321,11 @@
     }
   },
   "errors": {
+    "leskamas": "403 Client Error: Forbidden for url: https://www.leskamas.com/en-gb/sell-kamas.html?_ts=1798023483",
     "tryandjudge": "page fetched but no prices matched (site layout may have changed)"
   },
   "stale_sites": [
+    "leskamas",
     "tryandjudge"
   ],
   "link_only_sites": []
