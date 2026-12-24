@@ -1,5 +1,5 @@
 {
-  "updated_at": "24/12/2026 02:48 UTC",
+  "updated_at": "24/12/2026 09:30 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -114,24 +114,12 @@
       }
     },
     "leskamas": {
-      "Dakal": {
-        "price": 5.559,
-        "open": false
-      },
-      "Brial": {
-        "price": 5.559,
-        "open": false
-      },
-      "Kourial": {
-        "price": 6.202,
-        "open": false
-      },
       "Draconiros": {
-        "price": 6.322,
+        "price": 6.311,
         "open": false
       },
-      "Ombre": {
-        "price": 5.559,
+      "Hell Mina": {
+        "price": 5.951,
         "open": false
       },
       "Fallanster": {
