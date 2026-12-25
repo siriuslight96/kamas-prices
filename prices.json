@@ -1,5 +1,5 @@
 {
-  "updated_at": "25/12/2026 01:53 UTC",
+  "updated_at": "25/12/2026 08:25 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -114,24 +114,16 @@
       }
     },
     "leskamas": {
-      "Dakal": {
-        "price": 6.333,
-        "open": false
-      },
-      "Brial": {
-        "price": 3.978,
-        "open": false
-      },
       "Orukam": {
-        "price": 3.76,
+        "price": 3.815,
         "open": false
       },
       "Tylezia": {
-        "price": 3.76,
+        "price": 3.815,
         "open": false
       },
       "Talkasha": {
-        "price": 3.76,
+        "price": 3.815,
         "open": false
       },
       "Ombre": {
