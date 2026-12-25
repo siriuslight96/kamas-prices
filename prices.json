@@ -1,5 +1,5 @@
 {
-  "updated_at": "25/12/2026 15:55 UTC",
+  "updated_at": "25/12/2026 21:07 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -21,55 +21,55 @@
   "data": {
     "ibendouma": {
       "Dakal": {
-        "price": 5.362,
+        "price": 4.808,
         "open": false
       },
       "Rafal": {
-        "price": 3.807,
+        "price": 3.793,
         "open": true
       },
       "Brial": {
-        "price": 4.023,
+        "price": 4.071,
         "open": true
       },
       "Kourial": {
-        "price": 5.584,
+        "price": 5.357,
         "open": true
       },
       "Orukam": {
-        "price": 4.018,
+        "price": 3.688,
         "open": true
       },
       "Tylezia": {
-        "price": 3.569,
+        "price": 3.574,
         "open": true
       },
       "Draconiros": {
-        "price": 5.292,
+        "price": 5.757,
         "open": true
       },
       "Hell Mina": {
-        "price": 5.468,
+        "price": 5.696,
         "open": true
       },
       "Imagiro": {
-        "price": 3.918,
+        "price": 3.79,
         "open": true
       },
       "Talkasha": {
-        "price": 3.687,
+        "price": 3.919,
         "open": true
       },
       "Ombre": {
-        "price": 5.026,
+        "price": 4.92,
         "open": true
       },
       "Mikhal": {
-        "price": 5.538,
+        "price": 5.787,
         "open": true
       },
       "Salar": {
-        "price": 3.771,
+        "price": 3.788,
         "open": true
       },
       "Blair": {
@@ -89,15 +89,15 @@
         "open": false
       },
       "Boune": {
-        "price": 31.3,
+        "price": 31.243,
         "open": true
       },
       "Allisteria": {
-        "price": 9.401,
+        "price": 9.162,
         "open": true
       },
       "Fallanster": {
-        "price": 3.352,
+        "price": 3.223,
         "open": true
       },
       "Pandora": {
@@ -105,7 +105,7 @@
         "open": false
       },
       "Ogrest": {
-        "price": 42.517,
+        "price": 43.552,
         "open": false
       },
       "Rubilax": {
@@ -114,6 +114,18 @@
       }
     },
     "leskamas": {
+      "Blair": {
+        "price": 30.58,
+        "open": false
+      },
+      "Kelerog": {
+        "price": 30.58,
+        "open": false
+      },
+      "Tiliwan": {
+        "price": 25.74,
+        "open": false
+      },
       "Fallanster": {
         "price": 32.901,
         "open": false
