@@ -1,5 +1,5 @@
 {
-  "updated_at": "26/12/2026 18:56 UTC",
+  "updated_at": "26/12/2026 22:39 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -21,19 +21,19 @@
   "data": {
     "ibendouma": {
       "Dakal": {
-        "price": 5.4,
+        "price": 5.366,
         "open": true
       },
       "Rafal": {
-        "price": 4.0,
+        "price": 4.038,
         "open": true
       },
       "Brial": {
-        "price": 3.907,
+        "price": 4.133,
         "open": true
       },
       "Kourial": {
-        "price": 5.797,
+        "price": 5.929,
         "open": true
       },
       "Orukam": {
@@ -41,35 +41,35 @@
         "open": true
       },
       "Tylezia": {
-        "price": 3.88,
+        "price": 3.796,
         "open": true
       },
       "Draconiros": {
-        "price": 5.56,
+        "price": 5.688,
         "open": true
       },
       "Hell Mina": {
-        "price": 5.77,
+        "price": 5.778,
         "open": true
       },
       "Imagiro": {
-        "price": 3.802,
+        "price": 3.907,
         "open": true
       },
       "Talkasha": {
-        "price": 4.153,
+        "price": 4.05,
         "open": true
       },
       "Ombre": {
-        "price": 4.87,
+        "price": 5.03,
         "open": true
       },
       "Mikhal": {
-        "price": 5.809,
+        "price": 5.915,
         "open": true
       },
       "Salar": {
-        "price": 3.849,
+        "price": 3.855,
         "open": true
       },
       "Blair": {
@@ -89,15 +89,15 @@
         "open": false
       },
       "Boune": {
-        "price": 32.691,
+        "price": 31.813,
         "open": true
       },
       "Allisteria": {
-        "price": 9.503,
+        "price": 9.281,
         "open": true
       },
       "Fallanster": {
-        "price": 3.238,
+        "price": 3.243,
         "open": true
       },
       "Pandora": {
@@ -105,7 +105,7 @@
         "open": false
       },
       "Ogrest": {
-        "price": 33.578,
+        "price": 33.47,
         "open": false
       },
       "Rubilax": {
