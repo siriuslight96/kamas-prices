@@ -1,5 +1,5 @@
 {
-  "updated_at": "29/12/2026 20:27 UTC",
+  "updated_at": "30/12/2026 01:29 UTC",
   "sites": {
     "ibendouma": {
       "name": "iBendouma",
@@ -21,20 +21,20 @@
   "data": {
     "ibendouma": {
       "Dakal": {
-        "price": 5.817,
-        "open": true
+        "price": 5.803,
+        "open": false
       },
       "Rafal": {
-        "price": 3.902,
-        "open": true
+        "price": 3.909,
+        "open": false
       },
       "Brial": {
-        "price": 4.125,
-        "open": true
+        "price": 4.137,
+        "open": false
       },
       "Kourial": {
-        "price": 5.834,
-        "open": true
+        "price": 5.795,
+        "open": false
       },
       "Orukam": {
         "price": 3.749,
@@ -49,28 +49,28 @@
         "open": false
       },
       "Hell Mina": {
-        "price": 5.928,
-        "open": true
+        "price": 5.977,
+        "open": false
       },
       "Imagiro": {
-        "price": 3.348,
-        "open": true
+        "price": 3.457,
+        "open": false
       },
       "Talkasha": {
-        "price": 3.845,
-        "open": true
+        "price": 3.568,
+        "open": false
       },
       "Ombre": {
-        "price": 5.037,
-        "open": true
+        "price": 5.059,
+        "open": false
       },
       "Mikhal": {
-        "price": 6.191,
-        "open": true
+        "price": 6.005,
+        "open": false
       },
       "Salar": {
-        "price": 3.855,
-        "open": true
+        "price": 3.863,
+        "open": false
       },
       "Blair": {
         "price": 17.007,
@@ -89,16 +89,16 @@
         "open": false
       },
       "Boune": {
-        "price": 32.04,
-        "open": true
+        "price": 31.715,
+        "open": false
       },
       "Allisteria": {
-        "price": 9.432,
-        "open": true
+        "price": 9.31,
+        "open": false
       },
       "Fallanster": {
         "price": 3.459,
-        "open": true
+        "open": false
       },
       "Pandora": {
         "price": 37.561,
@@ -317,9 +317,11 @@
     }
   },
   "errors": {
+    "leskamas": "403 Client Error: Forbidden for url: https://www.leskamas.com/en-gb/sell-kamas.html?_ts=1798594160",
     "tryandjudge": "page fetched but no prices matched (site layout may have changed)"
   },
   "stale_sites": [
+    "leskamas",
     "tryandjudge"
   ],
   "link_only_sites": []
